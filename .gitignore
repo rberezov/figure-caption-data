@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+~$*.xlsx
+/figure-cache/
+/rebuilt/
+.DS_Store

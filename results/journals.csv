@@ -1,0 +1,5 @@
+journal,articles,contributing,figures,eligible,named,exact,typed,full,test,relaxed,sd,se,ci,span,sdse_full,single,single_full,bio_tech,explicit_full,full_pct,ci_low_pct,ci_high_pct,mean_article_pct,relaxed_pct,explicit_full_pct,sdse_full_pct,single_full_pct,multi_articles,mixed_articles
+GENETICS,20,9,111,16,16,5,3,3,2,3,6,2,7,1,3,14,3,1,1,18.750000,0.000000,50.000000,33.333333,18.750000,6.250000,37.500000,21.428571,5,0
+PLOS Genetics,35,14,250,55,55,29,21,18,9,19,35,10,10,0,18,45,13,17,15,32.727273,9.090909,62.000000,34.523810,34.545455,27.272727,40.000000,28.888889,11,2
+Molecular Biology of the Cell,29,12,242,38,38,33,31,31,4,31,34,4,0,0,31,27,22,19,19,81.578947,53.656359,100.000000,75.000000,81.578947,50.000000,81.578947,81.481481,9,0
+ALL,84,35,603,109,109,67,55,52,15,53,75,16,17,1,52,86,38,37,35,47.706422,30.327248,65.957447,48.095238,48.623853,32.110092,57.142857,44.186047,25,2

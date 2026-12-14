@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: dataset
+message: "При использовании данных укажите автора, название и версию набора."
+title: "Описание повторов в подписях к рисункам трёх биологических журналов за 2023–2025 годы"
+authors:
+  - family-names: "Березов"
+    given-names: "Р. В."
+version: "1.0.0"
+date-released: "2026-12-14"
+url: "https://github.com/rberezov/figure-caption-data/releases/tag/v1.0.0"
+repository-code: "https://github.com/rberezov/figure-caption-data"
+abstract: "Сведения о 84 статьях и разметка 109 подписей к рисункам, правила отбора, исходные ссылки и воспроизводимый расчёт показателей полноты описания повторов."
+keywords:
+  - "figure captions"
+  - "error bars"
+  - "reporting quality"
+  - "meta-research"
